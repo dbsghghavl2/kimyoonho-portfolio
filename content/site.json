@@ -910,12 +910,12 @@
         },
         {
           "title": "금지된 술법: 죽은 자의 소생",
-          "meta": "종이에 연필, 파스텔, 콘테 · 72.7×60.6cm(2개) · 2019 / 종이에 연필, 파스텔, 콘테 · 72.7×60.6cm · 2019",
+          "meta": "종이에 연필, 파스텔, 콘테 · 72.7×60.6cm(2개) · 2019 ",
           "subcategory": "금지된 술법: 죽은 자의 소생 (2019)",
           "images": [
             {
               "image": "/images/image132.png",
-              "caption": "<금지된 술법: 죽은 자의 소생>_2019",
+              "caption": "",
               "w": 1922,
               "h": 1261
             },
@@ -932,26 +932,26 @@
           ]
         },
         {
-          "title": "맨배트(manbet)",
+          "title": "맨배트(manBet)",
           "meta": "아이소핑크, 아크릴, 아크릴 거울에 연필, 콘테, 스프레이, 아크릴 채색 · 90×30×225cm · 2021",
           "subcategory": "맨배트 (2021)",
           "images": [
             {
               "image": "/images/image135.jpeg",
-              "caption": "<맨베트>_2021",
+              "caption": "",
               "w": 718,
               "h": 1472
             },
             {
               "image": "/images/image136.jpeg",
-              "caption": "<맨베트>_2021",
+              "caption": "",
               "w": 735,
               "h": 1473
             }
           ]
         },
         {
-          "title": "맨배트(manbet)",
+          "title": "맨배트(manBet)",
           "meta": "철 지지대, 신발끈, 아이소핑크에 연필, 스프레이, 아크릴 채색 · 60×40×192cm · 2021",
           "subcategory": "맨배트 (2021)",
           "images": [
@@ -959,11 +959,6 @@
               "image": "/images/image137.jpeg",
               "w": 610,
               "h": 736
-            },
-            {
-              "image": "/images/image138.jpeg",
-              "w": 506,
-              "h": 694
             },
             {
               "image": "/images/image139.png",
@@ -984,11 +979,16 @@
               "image": "/images/image142.png",
               "w": 346,
               "h": 395
+            },
+            {
+              "image": "/images/image138.jpeg",
+              "w": 506,
+              "h": 694
             }
           ]
         },
         {
-          "title": "맨배트(manbet)",
+          "title": "맨배트(manBet)",
           "meta": "아이소핑크에 연필, 스프레이, 아크릴 채색 · 62×10×90cm · 2021",
           "subcategory": "맨배트 (2021)",
           "images": [
@@ -1010,7 +1010,7 @@
           ]
         },
         {
-          "title": "맨배트(manbet)",
+          "title": "맨배트(manBet)",
           "meta": "아이소핑크에 연필, 스프레이, 아크릴 채색 · 63×10×59cm · 2021",
           "subcategory": "맨배트 (2021)",
           "images": [
@@ -1026,7 +1026,7 @@
             },
             {
               "image": "/images/image148.jpeg",
-              "caption": "함께 있는 두 맨배트",
+              "caption": "",
               "w": 1495,
               "h": 1526
             }
@@ -1039,19 +1039,19 @@
           "images": [
             {
               "image": "/images/image149.jpeg",
-              "caption": "분리된 사고와 진영을 찢고 섞어버리는 불사조의 날개짓 <불사조>_2021",
+              "caption": "",
               "w": 1615,
               "h": 1497
             },
             {
               "image": "/images/image150.jpeg",
-              "caption": "불사조-지크 카이저 라인하르트에게 경의를 보내며 의 부분 모습",
+              "caption": "",
               "w": 982,
               "h": 1473
             },
             {
               "image": "/images/image151.jpeg",
-              "caption": "불사조-지크 카이저 라인하르트에게 경의를 보내며 의 부분 모습",
+              "caption": "",
               "w": 981,
               "h": 1472
             },
@@ -1063,19 +1063,19 @@
           ]
         },
         {
-          "title": "메타(meta)",
+          "title": "메타(Meta)",
           "meta": "아이소핑크에 콘테, 아크릴 채색 · 10×90×177cm · 2022",
           "subcategory": "메타 (2022)",
           "images": [
             {
               "image": "/images/image153.jpeg",
-              "caption": "<메타>_2022",
+              "caption": "",
               "w": 866,
               "h": 1299
             },
             {
               "image": "/images/image154.jpeg",
-              "caption": "<메타>_2022",
+              "caption": "",
               "w": 871,
               "h": 1299
             }
@@ -1101,7 +1101,7 @@
           ]
         },
         {
-          "title": "메타폼(meta form)",
+          "title": "메타폼(Meta Form)",
           "meta": "아이소핑크에 아크릴 채색 · 70×75×80cm · 2022",
           "subcategory": "메타 (2022)",
           "images": [
