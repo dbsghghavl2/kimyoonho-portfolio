@@ -1163,19 +1163,19 @@
           "images": [
             {
               "image": "/images/image164.jpeg",
-              "caption": "<딱따구리>_2020",
+              "caption": "",
               "w": 1040,
               "h": 1559
             },
             {
               "image": "/images/image165.jpeg",
-              "caption": "여러 각도에서의 딱따구리",
+              "caption": "",
               "w": 1058,
               "h": 1587
             },
             {
               "image": "/images/image166.jpeg",
-              "caption": "여러 각도에서의 딱따구리",
+              "caption": "",
               "w": 628,
               "h": 1001
             }
@@ -1206,13 +1206,13 @@
             },
             {
               "image": "/images/image169.jpeg",
-              "caption": "여러 각도에서의 반숙이",
+              "caption": "",
               "w": 1025,
               "h": 1179
             },
             {
               "image": "/images/image170.jpeg",
-              "caption": "여러 각도에서의 반숙이",
+              "caption": "",
               "w": 1058,
               "h": 1179
             }
@@ -1252,19 +1252,19 @@
             },
             {
               "image": "/images/image176.jpeg",
-              "caption": "<원, 나선>의 부분 모습",
+              "caption": "",
               "w": 902,
               "h": 1646
             },
             {
               "image": "/images/image177.jpeg",
-              "caption": "<원, 나선>의 부분 모습",
+              "caption": "",
               "w": 1212,
               "h": 808
             },
             {
               "image": "/images/image178.jpeg",
-              "caption": "<원, 나선>의 부분 모습",
+              "caption": "",
               "w": 866,
               "h": 577
             }
@@ -1373,12 +1373,14 @@
             {
               "image": "/images/image194.jpeg",
               "w": 3715,
-              "h": 2477
+              "h": 2477,
+              "caption": "<물>의 부분 모습 "
             },
             {
               "image": "/images/image195.jpeg",
               "w": 3717,
-              "h": 2478
+              "h": 2478,
+              "caption": "<물>의 부분 모습"
             }
           ]
         },
@@ -1395,15 +1397,9 @@
             },
             {
               "image": "/images/image197.jpeg",
-              "note": "뜨거운 열수구와 차가운 바닷물이 만나, 형성된 것으로 보는 최초의 생명체 루카(LUCA, Last Universal Common Ancestor)와 같이,\n불과 물의 만남은 서로를 파괴하는 것이 아닌, 전기의 탄생으로 전개되었다. 이것은 양극단의 통섭이자 생명, 진화의 나아감이다.",
+              "note": "",
               "w": 556,
               "h": 834
-            },
-            {
-              "image": "/images/image198.jpeg",
-              "note": "뜨거운 열수구와 차가운 바닷물이 만나, 형성된 것으로 보는 최초의 생명체 루카(LUCA, Last Universal Common Ancestor)와 같이,\n불과 물의 만남은 서로를 파괴하는 것이 아닌, 전기의 탄생으로 전개되었다. 이것은 양극단의 통섭이자 생명, 진화의 나아감이다.",
-              "w": 700,
-              "h": 465
             },
             {
               "image": "/images/image199.jpeg",
@@ -1428,11 +1424,6 @@
               "h": 773
             },
             {
-              "image": "/images/image202.jpeg",
-              "w": 434,
-              "h": 603
-            },
-            {
               "image": "/images/image203.jpeg",
               "w": 3717,
               "h": 2478
@@ -1451,6 +1442,11 @@
               "image": "/images/image206.jpeg",
               "w": 3717,
               "h": 2478
+            },
+            {
+              "image": "/images/image202.jpeg",
+              "w": 434,
+              "h": 603
             },
             {
               "image": "/images/image207.jpg",
