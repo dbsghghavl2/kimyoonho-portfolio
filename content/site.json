@@ -234,102 +234,72 @@
               "image": "/images/image26.jpeg",
               "w": 2059,
               "h": 1402
+            }
+          ]
+        },
+        {
+          "title": "전시장 곳곳에 놓인 드로잉",
+          "subcategory": "무풍지대의 바람 (2017)",
+          "images": [
+            {
+              "image": "/images/uploads/image27.jpeg"
             },
             {
-              "image": "/images/image27.jpeg",
-              "caption": "전시장 곳곳에 놓인 드로잉",
-              "w": 1576,
-              "h": 492
+              "image": "/images/uploads/image28.jpeg"
             },
             {
-              "image": "/images/image28.jpeg",
-              "caption": "전시장 곳곳에 놓인 드로잉",
-              "w": 1283,
-              "h": 422
+              "image": "/images/uploads/image29.jpeg"
+            }
+          ]
+        },
+        {
+          "title": "쓰고 남은 종이와 벽에 한 드로잉",
+          "subcategory": "무풍지대의 바람 (2017)",
+          "images": [
+            {
+              "image": "/images/uploads/image30.jpeg"
             },
             {
-              "image": "/images/image29.jpeg",
-              "caption": "전시장 곳곳에 놓인 드로잉",
-              "w": 1703,
-              "h": 558
+              "image": "/images/uploads/image31.jpeg"
             },
             {
-              "image": "/images/image30.jpeg",
-              "caption": "쓰고 남은 종이와 벽에 한 드로잉",
-              "w": 970,
-              "h": 732
+              "image": "/images/uploads/image32.jpeg"
             },
             {
-              "image": "/images/image31.jpeg",
-              "caption": "쓰고 남은 종이와 벽에 한 드로잉",
-              "w": 628,
-              "h": 1127
+              "image": "/images/uploads/image33.jpeg"
             },
             {
-              "image": "/images/image32.jpeg",
-              "caption": "쓰고 남은 종이와 벽에 한 드로잉",
-              "w": 1002,
-              "h": 668
+              "image": "/images/uploads/image34.jpeg"
+            }
+          ]
+        },
+        {
+          "subcategory": "무풍지대의 바람 (2017)",
+          "title": "<무풍지대의 바람> 전시 전경",
+          "images": [
+            {
+              "image": "/images/uploads/image35.jpeg"
             },
             {
-              "image": "/images/image33.jpeg",
-              "caption": "쓰고 남은 종이와 벽에 한 드로잉",
-              "w": 624,
-              "h": 403
+              "image": "/images/uploads/image36.jpeg"
             },
             {
-              "image": "/images/image34.jpeg",
-              "caption": "쓰고 남은 종이와 벽에 한 드로잉",
-              "w": 441,
-              "h": 537
+              "image": "/images/uploads/image37.jpeg"
             },
             {
-              "image": "/images/image35.jpeg",
-              "caption": "<무풍지대의 바람> 전시 전경",
-              "w": 2201,
-              "h": 1049
+              "image": "/images/uploads/image38.jpeg"
             },
             {
-              "image": "/images/image36.jpeg",
-              "w": 2203,
-              "h": 1374,
-              "caption": "<무풍지대의 바람> 전시 전경"
+              "image": "/images/uploads/image39.jpeg"
             },
             {
-              "image": "/images/image37.jpeg",
-              "w": 2140,
-              "h": 1396,
-              "caption": "<무풍지대의 바람> 전시 전경"
+              "image": "/images/uploads/image40.jpeg"
             },
             {
-              "image": "/images/image38.jpeg",
-              "w": 2115,
-              "h": 1448,
-              "caption": "<무풍지대의 바람> 전시 전경"
+              "image": "/images/uploads/image41.jpeg"
             },
             {
-              "image": "/images/image39.jpeg",
-              "w": 1969,
-              "h": 1539,
-              "caption": "<무풍지대의 바람> 전시 전경"
-            },
-            {
-              "image": "/images/image40.jpeg",
-              "w": 2097,
-              "h": 1423,
-              "caption": "<무풍지대의 바람> 전시 전경"
-            },
-            {
-              "image": "/images/image41.jpeg",
-              "w": 2201,
-              "h": 1467,
-              "caption": "<무풍지대의 바람> 전시 전경"
-            },
-            {
-              "image": "/images/image42.jpeg",
-              "w": 1282,
-              "h": 1001,
-              "caption": "<무풍지대의 바람> 전시 전경"
+              "image": "/images/uploads/image42.jpeg"
             }
           ]
         },
