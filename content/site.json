@@ -292,37 +292,44 @@
             {
               "image": "/images/image36.jpeg",
               "w": 2203,
-              "h": 1374
+              "h": 1374,
+              "caption": "<무풍지대의 바람> 전시 전경"
             },
             {
               "image": "/images/image37.jpeg",
               "w": 2140,
-              "h": 1396
+              "h": 1396,
+              "caption": "<무풍지대의 바람> 전시 전경"
             },
             {
               "image": "/images/image38.jpeg",
               "w": 2115,
-              "h": 1448
+              "h": 1448,
+              "caption": "<무풍지대의 바람> 전시 전경"
             },
             {
               "image": "/images/image39.jpeg",
               "w": 1969,
-              "h": 1539
+              "h": 1539,
+              "caption": "<무풍지대의 바람> 전시 전경"
             },
             {
               "image": "/images/image40.jpeg",
               "w": 2097,
-              "h": 1423
+              "h": 1423,
+              "caption": "<무풍지대의 바람> 전시 전경"
             },
             {
               "image": "/images/image41.jpeg",
               "w": 2201,
-              "h": 1467
+              "h": 1467,
+              "caption": "<무풍지대의 바람> 전시 전경"
             },
             {
               "image": "/images/image42.jpeg",
               "w": 1282,
-              "h": 1001
+              "h": 1001,
+              "caption": "<무풍지대의 바람> 전시 전경"
             }
           ]
         },
@@ -1294,7 +1301,7 @@
         },
         {
           "title": "불",
-          "meta": "아이소핑크, 레진, 시멘트에 아크릴 채색 · 가변설치(조각크기: 각각 45×50×150cm, 60×40×75cm) · 2023 / 아이소핑크에 아크릴 채색 · 가변크기(사진: 지름30x높이200cm) · 2023",
+          "meta": "아이소핑크, 레진, 시멘트에 아크릴 채색 · 가변설치(조각크기: 각각 45×50×150cm, 60×40×75cm) · 2023",
           "subcategory": "떨어지는 꽃잎, 흩날리는 수증기 (2023)",
           "images": [
             {
@@ -1319,26 +1326,25 @@
               "caption": "<불>의 부분 모습",
               "w": 866,
               "h": 1299
+            }
+          ]
+        },
+        {
+          "title": "불",
+          "subcategory": "떨어지는 꽃잎, 흩날리는 수증기 (2023)",
+          "meta": "아이소핑크에 아크릴 채색 · 가변크기(사진: 지름30x높이200cm) · 2023",
+          "images": [
+            {
+              "image": "/images/uploads/image186.jpeg"
             },
             {
-              "image": "/images/image186.jpeg",
-              "w": 1784,
-              "h": 1189
+              "image": "/images/uploads/image187.jpeg"
             },
             {
-              "image": "/images/image187.jpeg",
-              "w": 308,
-              "h": 465
+              "image": "/images/uploads/image188.jpeg"
             },
             {
-              "image": "/images/image188.jpeg",
-              "w": 3717,
-              "h": 2478
-            },
-            {
-              "image": "/images/image189.jpeg",
-              "w": 3717,
-              "h": 2478
+              "image": "/images/uploads/image189.jpeg"
             }
           ]
         },
@@ -2895,56 +2901,30 @@
               "caption": "<나를 위한 퍼포먼스>의 오브제들",
               "w": 1148,
               "h": 645
-            },
-            {
-              "image": "/images/image405.png",
-              "caption": "https://",
-              "note": "<선(線)과 선(禪)>\n_배드민턴 심판이 사용하는 수신호 중 4가지를 일정하게 반복하는 의자에 앉은 퍼포머,\n사다리 위에서 로댕의 생각하는 사람과 같은 포즈로 바닥에 수직, 수평으로 표시된 선을 바라보고 있는 퍼포머_가변크기_2020",
-              "w": 1148,
-              "h": 645
-            },
-            {
-              "image": "/images/image406.png",
-              "caption": "https://",
-              "note": "<선(線)과 선(禪)>\n_배드민턴 심판이 사용하는 수신호 중 4가지를 일정하게 반복하는 의자에 앉은 퍼포머,\n사다리 위에서 로댕의 생각하는 사람과 같은 포즈로 바닥에 수직, 수평으로 표시된 선을 바라보고 있는 퍼포머_가변크기_2020",
-              "w": 288,
-              "h": 162
-            },
-            {
-              "image": "/images/image407.png",
-              "caption": "https://",
-              "note": "<선(線)과 선(禪)>\n_배드민턴 심판이 사용하는 수신호 중 4가지를 일정하게 반복하는 의자에 앉은 퍼포머,\n사다리 위에서 로댕의 생각하는 사람과 같은 포즈로 바닥에 수직, 수평으로 표시된 선을 바라보고 있는 퍼포머_가변크기_2020",
-              "w": 288,
-              "h": 162
-            },
-            {
-              "image": "/images/image408.jpeg",
-              "caption": "https://",
-              "note": "<선(線)과 선(禪)>\n_배드민턴 심판이 사용하는 수신호 중 4가지를 일정하게 반복하는 의자에 앉은 퍼포머,\n사다리 위에서 로댕의 생각하는 사람과 같은 포즈로 바닥에 수직, 수평으로 표시된 선을 바라보고 있는 퍼포머_가변크기_2020",
-              "w": 288,
-              "h": 162
-            },
-            {
-              "image": "/images/image409.png",
-              "caption": "<선(線)과 선(禪)>의 다른 각도와 부분 모습",
-              "w": 883,
-              "h": 496
-            },
-            {
-              "image": "/images/image410.png",
-              "caption": "<선(線)과 선(禪)>의 다른 각도와 부분 모습",
-              "w": 722,
-              "h": 405
-            },
-            {
-              "image": "/images/image411.jpeg",
-              "caption": "<선(線)과 선(禪)>의 다른 각도와 부분 모습",
-              "w": 433,
-              "h": 243
             }
           ],
           "youtube": [
-            "g3DzsBLDJfo",
+            "g3DzsBLDJfo"
+          ]
+        },
+        {
+          "title": "<선(線)과 선(禪)>",
+          "meta": "배드민턴 심판이 사용하는 수신호 중 4가지를 일정하게 반복하는 의자에 앉은 퍼포머, 사다리 위에서 로댕의 생각하는 사람과 같은 포즈로 바닥에 수직, 수평으로 표시된 선을 바라보고 있는 퍼포머 · 가변크기 · 2020",
+          "images": [
+            {
+              "image": "/images/uploads/image405.png"
+            },
+            {
+              "image": "/images/uploads/image406.png"
+            },
+            {
+              "image": "/images/uploads/image407.png"
+            },
+            {
+              "image": "/images/uploads/image408.jpeg"
+            }
+          ],
+          "youtube": [
             "8jdZi77N0MM"
           ]
         },
